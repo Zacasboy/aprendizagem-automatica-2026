@@ -27,8 +27,8 @@ Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter
 ## Run any project
 
 ```bash
-git clone https://github.com/Zacasboy/aprendizagem-automatica-2026.git
-cd aprendizagem-automatica-2026
+git clone https://github.com/Zacasboy/machine-learning-portfolio.git
+cd machine-learning-portfolio
 pip install -r requirements.txt
 cd projects/heart-disease-prediction && python src/pipeline.py
 ```
