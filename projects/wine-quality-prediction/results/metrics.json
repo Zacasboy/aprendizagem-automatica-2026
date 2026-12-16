@@ -1,0 +1,30 @@
+{
+  "Baseline (mean)": {
+    "cv_rmse": 0.886,
+    "test_rmse": 0.906,
+    "test_mae": 0.696,
+    "test_r2": -0.0,
+    "within_1_point": 0.918
+  },
+  "Ridge Regression": {
+    "cv_rmse": 0.743,
+    "test_rmse": 0.779,
+    "test_mae": 0.597,
+    "test_r2": 0.26,
+    "within_1_point": 0.936
+  },
+  "MLP": {
+    "cv_rmse": 0.724,
+    "test_rmse": 0.781,
+    "test_mae": 0.604,
+    "test_r2": 0.257,
+    "within_1_point": 0.938
+  },
+  "Random Forest": {
+    "cv_rmse": 0.698,
+    "test_rmse": 0.737,
+    "test_mae": 0.563,
+    "test_r2": 0.338,
+    "within_1_point": 0.947
+  }
+}

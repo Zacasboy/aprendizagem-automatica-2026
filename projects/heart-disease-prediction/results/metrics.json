@@ -1,0 +1,40 @@
+{
+  "Logistic Regression": {
+    "cv_roc_auc": 0.896,
+    "test_accuracy": 0.869,
+    "test_f1": 0.886,
+    "test_roc_auc": 0.905,
+    "best_params": {
+      "C": "0.1"
+    }
+  },
+  "KNN": {
+    "cv_roc_auc": 0.896,
+    "test_accuracy": 0.787,
+    "test_f1": 0.822,
+    "test_roc_auc": 0.882,
+    "best_params": {
+      "n_neighbors": "7"
+    }
+  },
+  "Random Forest": {
+    "cv_roc_auc": 0.891,
+    "test_accuracy": 0.82,
+    "test_f1": 0.853,
+    "test_roc_auc": 0.894,
+    "best_params": {
+      "max_depth": "3",
+      "n_estimators": "200"
+    }
+  },
+  "MLP": {
+    "cv_roc_auc": 0.878,
+    "test_accuracy": 0.77,
+    "test_f1": 0.806,
+    "test_roc_auc": 0.871,
+    "best_params": {
+      "alpha": "0.1",
+      "hidden_layer_sizes": "(32,)"
+    }
+  }
+}
