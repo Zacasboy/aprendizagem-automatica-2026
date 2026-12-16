@@ -1,5 +1,7 @@
 # Machine Learning Portfolio
 
+![Machine Learning Portfolio](assets/banner.png)
+
 End-to-end machine learning projects in Python and scikit-learn, from data cleaning to model comparison and honest evaluation. Built during the Data Analysis degree at Instituto Politécnico da Guarda (Portugal), 2025/26.
 
 ## Projects
