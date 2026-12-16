@@ -20,9 +20,13 @@ End-to-end machine learning projects in Python and scikit-learn, from data clean
 
 Seven weekly labs covering linear and logistic regression, KNN, PCA, cross-validation, K-Means clustering and neural networks: see [`labs/`](labs).
 
+## Quality
+
+Every push runs all three pipelines on GitHub Actions ([workflow](.github/workflows/pipelines.yml)), so the results in the READMEs stay reproducible.
+
 ## Tech stack
 
-Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter
+Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter · GitHub Actions
 
 ## Run any project
 
