@@ -1,0 +1,26 @@
+name: ML pipelines
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  run-pipelines:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        project: [heart-disease-prediction, wine-quality-prediction, house-price-regression]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install numpy pandas scikit-learn matplotlib seaborn
+      - name: Run pipeline
+        working-directory: projects/${{ matrix.project }}
+        run: python src/pipeline.py
+      - name: Check results were written
+        working-directory: projects/${{ matrix.project }}
+        run: test -s results/metrics.json

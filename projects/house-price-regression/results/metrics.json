@@ -1,0 +1,23 @@
+{
+  "Polynomial degree 1": {
+    "loo_mae_eur": 25580,
+    "loo_r2": 0.912,
+    "train_r2": 0.929,
+    "price_per_m2_eur": 1581
+  },
+  "Polynomial degree 2": {
+    "loo_mae_eur": 26385,
+    "loo_r2": 0.901,
+    "train_r2": 0.93
+  },
+  "Polynomial degree 3": {
+    "loo_mae_eur": 28535,
+    "loo_r2": 0.876,
+    "train_r2": 0.93
+  },
+  "Polynomial degree 5": {
+    "loo_mae_eur": 31062,
+    "loo_r2": 0.86,
+    "train_r2": 0.946
+  }
+}
